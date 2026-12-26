@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; --gold: #d7b45a; --bg: #0b0b0c; --panel: #171719; --muted: #aaa; }
+body { margin: 0; background: radial-gradient(ellipse at top, #242016 0, var(--bg) 42rem); color: #f5f5f5; font-family: Arial, Helvetica, sans-serif; line-height: 1.55; }
+.top { max-width: 980px; margin: auto; padding: 22px 20px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #39301b; }
+.brand { color:#fff; font-weight:900; letter-spacing:1.2px; text-decoration:none; }
+.brand span, h1 span { color:var(--gold); }
+.tag, .eyebrow { color:var(--gold); font-size:.72rem; letter-spacing:2px; font-weight:700; }
+main { max-width:760px; margin:0 auto; padding:30px 18px 55px; }
+.hero { text-align:center; padding:38px 10px 28px; }
+h1 { margin:8px 0 0; font-size:clamp(2rem, 8vw, 3.6rem); letter-spacing:1px; line-height:1.1; }
+.subtitle { color:var(--gold); font-weight:800; letter-spacing:3px; margin:12px 0; }
+.intro, .muted { color:var(--muted); }
+.intro { max-width:550px; margin:12px auto; }
+.panel { background:linear-gradient(145deg, #1b1b1d, #121214); border:1px solid #39301b; border-radius:17px; padding:24px; margin:18px 0; box-shadow:0 12px 35px #0005; }
+h2 { margin:0 0 8px; font-size:1.25rem; }
+label { display:block; margin:18px 0 7px; font-weight:700; }
+input { width:100%; padding:15px; border:1px solid #514526; border-radius:10px; background:#09090a; color:white; font-size:1rem; outline:none; }
+input:focus { border-color:var(--gold); box-shadow:0 0 0 3px #d7b45a22; }
+button { width:100%; margin-top:14px; padding:15px; border:0; border-radius:10px; background:linear-gradient(90deg,#b18b32,var(--gold)); color:#15120a; font-weight:900; letter-spacing:.7px; cursor:pointer; }
+button:hover { filter:brightness(1.08); }
+.result { margin-top:18px; padding:15px; border-radius:10px; background:#292315; border:1px solid #806b35; color:#f3e5bf; }
+.info ul { padding-left:21px; color:#ddd; }
+.info li { margin:8px 0; }
+.notice { padding:13px; background:#211e16; border-left:3px solid var(--gold); color:#e8dfc8; border-radius:5px; }
+.official { display:inline-block; color:var(--gold); font-weight:700; margin-top:8px; }
+footer { text-align:center; padding:22px 15px 32px; border-top:1px solid #302817; color:#999; font-size:.82rem; }
+footer p { margin:4px; }
+@media (max-width:480px) { .tag { font-size:.58rem; letter-spacing:1px; } .panel { padding:19px; } }

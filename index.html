@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="JULIUS ZOGRATIS — outil informatif de diagnostic WhatsApp.">
+  <title>JULIUS ZOGRATIS | WhatsApp Ban Check</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">JULIUS <span>ZOGRATIS</span></a>
+    <span class="tag">OUTIL INFORMATIF</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">ESPACE DE DIAGNOSTIC</p>
+      <h1>JULIUS <span>ZOGRATIS</span></h1>
+      <p class="subtitle">WHATSAPP BAN CHECK</p>
+      <p class="intro">Un espace simple pour comprendre les problèmes d’accès à WhatsApp et préparer les prochaines étapes.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Diagnostic de compte</h2>
+      <p class="muted">Saisis un numéro au format international. Le numéro reste dans ton navigateur et n’est envoyé à aucun serveur.</p>
+      <form id="checkForm">
+        <label for="phone">Numéro de téléphone</label>
+        <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"
+          placeholder="+243XXXXXXXXX" required minlength="8">
+        <button type="submit">LANCER LE DIAGNOSTIC</button>
+      </form>
+      <div id="result" class="result" role="status" aria-live="polite" hidden></div>
+    </section>
+
+    <section class="panel info">
+      <h2>Que peut vérifier cet outil ?</h2>
+      <ul>
+        <li>Les informations que tu déclares sur le message affiché dans WhatsApp.</li>
+        <li>Les étapes générales à suivre en cas de problème de connexion.</li>
+        <li>La préparation d’un message de demande de réexamen.</li>
+      </ul>
+      <p class="notice"><strong>Important :</strong> cet outil ne se connecte pas aux systèmes de WhatsApp et ne peut pas confirmer si un numéro est banni. Seul WhatsApp peut confirmer officiellement le statut d’un compte.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Préparer une demande d’assistance</h2>
+      <p class="muted">Si WhatsApp affiche que ton compte ne peut pas utiliser le service, utilise l’option de demande de réexamen dans l’application officielle. N’envoie jamais ton code de vérification à quelqu’un.</p>
+      <a class="official" href="https://www.whatsapp.com/contact/" target="_blank" rel="noopener noreferrer">Consulter l’assistance officielle WhatsApp ↗</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 JULIUS ZOGRATIS</p>
+    <p>Projet indépendant — non affilié à WhatsApp ou Meta.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
